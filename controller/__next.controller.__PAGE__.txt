@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:"$Sreact.suspense"
+3:I[89068,["/_next/static/chunks/bbba39922741557c.js","/_next/static/chunks/ebd856a11355a461.js","/_next/static/chunks/7ec86db587d55e44.js","/_next/static/chunks/29566e0f928300a5.js"],"default"]
+4:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/d2be314c3ece3fbe.js"],"OutletBoundary"]
+0:{"buildId":"TkAzm78mwk1ZX3oGHj6xL","rsc":["$","$1","c",{"children":[["$","$2",null,{"fallback":["$","div",null,{"className":"min-h-screen bg-gray-100 flex items-center justify-center","children":["$","div",null,{"className":"text-center","children":[["$","div",null,{"className":"animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"}],["$","p",null,{"className":"text-lg text-gray-600","children":"Lade Controller-Ansicht..."}]]}]}],"children":["$","$L3",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/7ec86db587d55e44.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/29566e0f928300a5.js","async":true}]],["$","$L4",null,{"children":["$","$2",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"loading":null,"isPartial":false}
+5:null
